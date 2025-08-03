@@ -25,7 +25,6 @@ Currently supported NMEA 2000 PGNs:
 | 129025        | `0x1F801`  | Position, Rapid Update |
 | 129028        | `0x1F804`  | GNSS Delta Altitude |
 | 127250        | `0x1F112`  | Vessel Heading |
-| 127496        | `0x1F218`  | Trip Parameters, Vessel |
 | 127251        | `0x1F113`  | Rate of Turn |
 | 127257        | `0x1F119`  | Attitude |
 | 127505        | `0x1F211`  | Fluid Level |
